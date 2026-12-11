@@ -1,0 +1,61 @@
+ticker,company,sector,current_shares
+MSFT,Microsoft,Software,7426194552.0
+ORCL,Oracle,Software,3117708046.0
+CRM,Salesforce,Software,796000000.0
+ADBE,Adobe,Software,389200000.0
+NOW,ServiceNow,Software,1037917000.0
+INTU,Intuit,Software,263469358.0
+WDAY,Workday,Software,238000000.0
+SNOW,Snowflake,Software,356200000.0
+PANW,Palo Alto Networks,Software,821000000.0
+ADSK,Autodesk,Software,208000000.0
+NVDA,NVIDIA,Semiconductors,24000000000.0
+AMD,AMD,Semiconductors,1655065573.0
+AVGO,Broadcom,Semiconductors,4773629865.0
+INTC,Intel,Semiconductors,5315000000.0
+QCOM,Qualcomm,Semiconductors,1070000000.0
+TXN,Texas Instruments,Semiconductors,913770316.0
+MU,Micron,Semiconductors,1134934313.0
+ADI,Analog Devices,Semiconductors,482676413.0
+MRVL,Marvell,Semiconductors,899978000.0
+AMAT,Applied Materials,Semiconductors,793597443.0
+WMT,Walmart,Retail,7918469898.0
+COST,Costco,Retail,443812005.0
+TGT,Target,Retail,452742139.0
+HD,Home Depot,Retail,997852247.0
+LOW,Lowe's,Retail,561047916.0
+TJX,TJX Companies,Retail,1094143141.0
+DG,Dollar General,Retail,218388799.0
+DLTR,Dollar Tree,Retail,185919516.0
+BBY,Best Buy,Retail,208672334.0
+ROST,Ross Stores,Retail,318041833.0
+LLY,Eli Lilly,Pharma & Biotech,890745031.0
+JNJ,Johnson & Johnson,Pharma & Biotech,2407310266.0
+ABBV,AbbVie,Pharma & Biotech,1767616306.0
+MRK,Merck,Pharma & Biotech,2465245688.0
+PFE,Pfizer,Pharma & Biotech,5699853733.0
+BMY,Bristol-Myers Squibb,Pharma & Biotech,2044085831.0
+AMGN,Amgen,Pharma & Biotech,540911490.0
+GILD,Gilead,Pharma & Biotech,1240338614.0
+VRTX,Vertex,Pharma & Biotech,253537674.0
+REGN,Regeneron,Pharma & Biotech,103447859.0
+CAT,Caterpillar,Industrials,457594174.0
+DE,Deere,Industrials,269625412.0
+HON,Honeywell,Industrials,317358518.0
+GE,GE Aerospace,Industrials,1033351921.0
+MMM,3M,Industrials,516729574.0
+ETN,Eaton,Industrials,388500000.0
+EMR,Emerson,Industrials,548600000.0
+ITW,Illinois Tool Works,Industrials,284200000.0
+PH,Parker-Hannifin,Industrials,126096795.0
+ROK,Rockwell Automation,Industrials,109758673.0
+MCD,McDonald's,Restaurants,705784744.0
+SBUX,Starbucks,Restaurants,1140100000.0
+CMG,Chipotle,Restaurants,1264975000.0
+YUM,Yum! Brands,Restaurants,268258657.0
+DRI,Darden,Restaurants,113143224.0
+QSR,Restaurant Brands,Restaurants,348350731.0
+DPZ,Domino's,Restaurants,32896056.0
+TXRH,Texas Roadhouse,Restaurants,65625375.0
+WING,Wingstop,Restaurants,27053133.0
+CAVA,CAVA Group,Restaurants,116843466.0
