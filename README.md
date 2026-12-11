@@ -2,7 +2,7 @@
 
 **An interactive trading-comps tool that values any of 60 large-cap US companies against its peers and turns peer multiples into an implied share price.**
 
-**[▶ Open the live app](LIVE_URL)** · Built with Python, Streamlit, Plotly and [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
+**[▶ Open the live app](https://comps-valuation-dashboard.streamlit.app)** · Built with Python, Streamlit, Plotly and [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)
 
 ![Comps table](docs/comps-table.png)
 
